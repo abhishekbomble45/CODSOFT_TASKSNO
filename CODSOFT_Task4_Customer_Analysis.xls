@@ -1,0 +1,9 @@
+Customer,Age,City,Sales,Customer_Segment
+Abhi,25,Pune,5000,Low Value
+Sneha,30,Mumbai,7000,Medium Value
+Amit,28,Pune,4500,Low Value
+Priya,35,Nashik,8000,High Value
+Rahul,25,Pune,5000,Low Value
+Neha,30,Mumbai,6000,Medium Value
+Unknown,40,Delhi,9000,High Value
+Karan,30,Delhi,6000,Medium Value
